@@ -118,6 +118,16 @@
     }
   },
   "ext": {
+    "i18n": {
+      "en": {
+        "name": "LIGHT SIGNATURE",
+        "description": "LIGHT SIGNATURE — car light-signature face, taillights and headlights\n\nHow to bring a Xiaomi concept race car onto your wrist: this is my take\n\nCurrently supports Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6\nUpdate: added a REDMI Watch 6 version; the main screen and AOD on Band 10 and the Pro models now also show battery level\nDue to AstroBox platform limits, Live Photos can't be uploaded. To see the screen-on and AOD animations, and detailed instructions on how to use it, head over to Xiaohongshu (RedNote) @叫我Brin就好"
+      },
+      "ja": {
+        "name": "モーションライト LIGHT SIGNATURE",
+        "description": "LIGHT SIGNATURE — 車のライトシグネチャー文字盤、テールライトとヘッドライト\n\nXiaomiのコンセプトレーシングカーを手首に乗せるにはどうするか、これが私の答えです。\n\n現在、Xiaomi Smart Band 10 / 11 / 9 Pro / 10 Pro / REDMI Watch 6に対応しています。\n更新：REDMI Watch 6版を追加しました。Band 10とProのメイン画面・常時表示(AOD)でもバッテリー残量が見られるようになりました。\nAstroBoxの仕様上、Live Photoをアップロードできません。画面点灯時と常時表示(AOD)のアニメーション、詳しい使い方の説明は、小紅書（RedNote）@叫我Brin就好 をご覧ください。"
+      }
+    },
     "enableAstroBoxCreatorFeatures": true
   }
 }
